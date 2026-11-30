@@ -2,6 +2,8 @@
 
 My name is Francesco, known online as **Domakingo**, and I’m a student passionate about technology and nerd culture.
 
+🌐 **Portfolio:** [francescomiranda.dev](https://francescomiranda.dev)
+
 ---
 
 ## 🌸 What I Can Do
@@ -25,6 +27,7 @@ My name is Francesco, known online as **Domakingo**, and I’m a student passion
 ---
 
 ## 🎵 Find Me Here:
+[![Portfolio](https://img.shields.io/badge/Portfolio-francescomiranda.dev-464DFA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://francescomiranda.dev)  
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/807vo122hfc8sbozsms5xcoi1?si=tQP7a2xYRcC72g0Ic-z3uQ)  
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/351377109710536704)  
 
